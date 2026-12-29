@@ -1,0 +1,5 @@
+z 1/10 u 9/10 epsilon 1/99 lengths 1..5, 62 stationary masses and derivatives
+z 1/4 u 1 epsilon 1/100000 lengths 1..5, 62 stationary masses and derivatives
+z 3/4 u 1/8 epsilon 1/4 lengths 1..5, 62 stationary masses and derivatives
+z 1/2 u 1/2 epsilon 1/15 lengths 1..5, 62 stationary masses and derivatives
+All generator, stationary and first-order identities hold exactly.
