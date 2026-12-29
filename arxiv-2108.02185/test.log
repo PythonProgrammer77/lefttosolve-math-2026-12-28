@@ -1,0 +1,6 @@
+d=2: 354 pieces, 3578 certified full-rank pinned matrices
+d=3: 463 pieces, 6631 certified full-rank pinned matrices
+d=4: 472 pieces, 8840 certified full-rank pinned matrices
+d=5: 472 pieces, 10932 certified full-rank pinned matrices
+18135 exact strict forest inequalities
+c=4 d=2: a_plus=0.8557433346 rho=0.4465654045, limiting core mismatch=0.0224129938
