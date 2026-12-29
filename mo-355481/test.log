@@ -1,0 +1,5 @@
+labels 2 grid denominator 10 pairs 121 max ratio 1
+labels 4 grid denominator 9 pairs 48400 max ratio 5
+labels 16 grid denominator 30 pairs 4000 max ratio 55/6
+labels 256 grid denominator 49 pairs 500 max ratio 12
+loopless labelled digraphs 4096 ordered subfamilies and radii 13017
