@@ -1,0 +1,6 @@
+dimension 1 small-vector replacements 10
+dimension 2 small-vector replacements 100
+dimension 3 small-vector replacements 1000
+dimension 4 small-vector replacements 10000
+holes 14 radial checks 4032
+All assertions passed. Topological and infinite steps are analytic.
