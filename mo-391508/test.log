@@ -1,0 +1,9 @@
+q=0.1000, det(G)/q^8=-0.332442042
+q=0.0500, det(G)/q^8=-0.333110961
+q=0.0250, det(G)/q^8=-0.333277768
+q=0.0125, det(G)/q^8=-0.333319444
+4000 faces, 128 patches, t=0.080000, d/h=1.016366, 4696 outliers, m/sqrt(n/t)=21.001150
+16000 faces, 128 patches, t=0.080000, d/h=1.016021, 11152 outliers, m/sqrt(n/t)=24.936630
+64000 faces, 128 patches, t=0.080000, d/h=1.015935, 24136 outliers, m/sqrt(n/t)=26.984868
+64000 faces, 288 patches, t=0.040000, d/h=1.007087, 33984 outliers, m/sqrt(n/t)=26.866711
+128000 faces, 512 patches, t=0.040000, d/h=1.003983, 64880 outliers, m/sqrt(n/t)=36.269023
