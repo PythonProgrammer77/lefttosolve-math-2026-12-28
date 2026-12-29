@@ -1,0 +1,12 @@
+block bound 1038
+failure comparisons 876
+gaps vs direct dynamic programming 504
+large mass comparison 288
+positive stopped bounds 237
+posterior shortfall comparisons 1164
+rare mean instances with equal and unequal means 60
+rational density tail checks 24
+stopped lower bound 1008
+strictly positive block tests 497
+weighted tail comparison 504
+Commitment loss scaled by 10^12 and rounded down 5533145016 5533142931
