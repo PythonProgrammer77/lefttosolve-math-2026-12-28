@@ -1,0 +1,12 @@
+vertices 2 supports 1 instances 181 triples 362 [(2, 23), (3, 27), (4, 22), (5, 18), (6, 22), (7, 14), (8, 16), (9, 19), (10, 20)]
+vertices 3 supports 2 instances 387 triples 4644 [(2, 51), (3, 49), (4, 47), (5, 47), (6, 31), (7, 37), (8, 31), (9, 20), (10, 14), (11, 11), (12, 13), (13, 11), (14, 6), (15, 7), (16, 7), (17, 3), (18, 2)]
+vertices 4 supports 5 instances 1268 triples 45648 [(2, 270), (3, 252), (4, 195), (5, 111), (6, 104), (7, 75), (8, 67), (9, 49), (10, 46), (11, 33), (12, 23), (13, 13), (14, 11), (15, 8), (16, 8), (17, 2), (18, 1)]
+vertices 5 supports 15 instances 10922 triples 873760 [(2, 3432), (3, 3551), (4, 2080), (5, 676), (6, 309), (7, 235), (8, 177), (9, 153), (10, 110), (11, 70), (12, 53), (13, 36), (14, 16), (15, 9), (16, 7), (17, 6), (18, 2)]
+sharpness k 3 failed routing states 7
+sharpness k 5 failed routing states 30
+sharpness k 7 failed routing states 88
+sharpness k 9 failed routing states 182
+sharpness k 11 failed routing states 312
+sharpness k 13 failed routing states 478
+sharpness k 15 failed routing states 680
+cut and parity checks through k=201
