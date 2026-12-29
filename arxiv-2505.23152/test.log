@@ -1,0 +1,78 @@
+n = 3 m = None multipliers 7 PSD ranks [2, 2, 1]
+n = 4 m = None multipliers 7 PSD ranks [2, 2, 0, 1]
+n = 5 m = None multipliers 17 PSD ranks [3, 4, 2, 2, 1]
+n = 6 m = None multipliers 17 PSD ranks [3, 4, 2, 1, 2, 1]
+n = 7 m = None multipliers 34 PSD ranks [4, 6, 4, 3, 3, 2, 1]
+n = 8 m = None multipliers 34 PSD ranks [4, 6, 4, 3, 1, 3, 2, 1]
+n = 9 m = None multipliers 60 PSD ranks [5, 8, 6, 5, 3, 4, 3, 2, 1]
+n = 10 m = None multipliers 60 PSD ranks [5, 8, 6, 5, 3, 1, 4, 3, 2, 1]
+n = 11 m = None multipliers 97 PSD ranks [6, 10, 8, 7, 5, 3, 5, 4, 3, 2, 1]
+n = 12 m = None multipliers 97 PSD ranks [6, 10, 8, 7, 5, 3, 1, 5, 4, 3, 2, 1]
+n = 13 m = None multipliers 147 PSD ranks [7, 12, 10, 9, 7, 5, 3, 6, 5, 4, 3, 2, 1]
+n = 14 m = None multipliers 147 PSD ranks [7, 12, 10, 9, 7, 5, 3, 1, 6, 5, 4, 3, 2, 1]
+n = 15 m = None multipliers 212 PSD ranks [8, 14, 12, 11, 9, 7, 5, 3, 7, 6, 5, 4, 3, 2, 1]
+n = 16 m = None multipliers 212 PSD ranks [8, 14, 12, 11, 9, 7, 5, 3, 1, 7, 6, 5, 4, 3, 2, 1]
+n = 17 m = None multipliers 294 PSD ranks [9, 16, 14, 13, 11, 9, 7, 5, 3, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 18 m = None multipliers 294 PSD ranks [9, 16, 14, 13, 11, 9, 7, 5, 3, 1, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 19 m = None multipliers 395 PSD ranks [10, 18, 16, 15, 13, 11, 9, 7, 5, 3, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 20 m = None multipliers 395 PSD ranks [10, 18, 16, 15, 13, 11, 9, 7, 5, 3, 1, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 21 m = None multipliers 517 PSD ranks [11, 20, 18, 17, 15, 13, 11, 9, 7, 5, 3, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 22 m = None multipliers 517 PSD ranks [11, 20, 18, 17, 15, 13, 11, 9, 7, 5, 3, 1, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 23 m = None multipliers 662 PSD ranks [12, 22, 20, 19, 17, 15, 13, 11, 9, 7, 5, 3, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 24 m = None multipliers 662 PSD ranks [12, 22, 20, 19, 17, 15, 13, 11, 9, 7, 5, 3, 1, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 25 m = None multipliers 832 PSD ranks [13, 24, 22, 21, 19, 17, 15, 13, 11, 9, 7, 5, 3, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 26 m = None multipliers 832 PSD ranks [13, 24, 22, 21, 19, 17, 15, 13, 11, 9, 7, 5, 3, 1, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 27 m = None multipliers 1029 PSD ranks [14, 26, 24, 23, 21, 19, 17, 15, 13, 11, 9, 7, 5, 3, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 28 m = None multipliers 1029 PSD ranks [14, 26, 24, 23, 21, 19, 17, 15, 13, 11, 9, 7, 5, 3, 1, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 29 m = None multipliers 1255 PSD ranks [15, 28, 26, 25, 23, 21, 19, 17, 15, 13, 11, 9, 7, 5, 3, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 30 m = None multipliers 1255 PSD ranks [15, 28, 26, 25, 23, 21, 19, 17, 15, 13, 11, 9, 7, 5, 3, 1, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 31 m = None multipliers 1512 PSD ranks [16, 30, 28, 27, 25, 23, 21, 19, 17, 15, 13, 11, 9, 7, 5, 3, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 32 m = None multipliers 1512 PSD ranks [16, 30, 28, 27, 25, 23, 21, 19, 17, 15, 13, 11, 9, 7, 5, 3, 1, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 33 m = None multipliers 1802 PSD ranks [17, 32, 30, 29, 27, 25, 23, 21, 19, 17, 15, 13, 11, 9, 7, 5, 3, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 34 m = None multipliers 1802 PSD ranks [17, 32, 30, 29, 27, 25, 23, 21, 19, 17, 15, 13, 11, 9, 7, 5, 3, 1, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 35 m = None multipliers 2127 PSD ranks [18, 34, 32, 31, 29, 27, 25, 23, 21, 19, 17, 15, 13, 11, 9, 7, 5, 3, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 36 m = None multipliers 2127 PSD ranks [18, 34, 32, 31, 29, 27, 25, 23, 21, 19, 17, 15, 13, 11, 9, 7, 5, 3, 1, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n = 5 m = 4 multipliers 7 PSD ranks [2, 3, 1, 1]
+n = 6 m = 4 multipliers 7 PSD ranks [2, 3, 1, 0, 1]
+n = 6 m = 5 multipliers 17 PSD ranks [3, 5, 3, 1, 2, 1]
+n = 7 m = 4 multipliers 7 PSD ranks [2, 3, 1, 0, 1]
+n = 7 m = 5 multipliers 17 PSD ranks [3, 5, 3, 1, 2, 1]
+n = 7 m = 6 multipliers 17 PSD ranks [3, 5, 3, 1, 2, 1]
+n = 8 m = 4 multipliers 7 PSD ranks [2, 3, 1, 0, 0, 1]
+n = 8 m = 5 multipliers 17 PSD ranks [3, 5, 3, 1, 0, 2, 1]
+n = 8 m = 6 multipliers 17 PSD ranks [3, 5, 3, 1, 0, 2, 1]
+n = 8 m = 7 multipliers 34 PSD ranks [4, 7, 5, 3, 1, 3, 2, 1]
+n 3 interval 0 40 /100 degrees [11, 5, 5] boxes 1
+n 3 interval 40 52 /100 degrees [11, 5, 5] boxes 1
+n 3 interval 52 100 /100 degrees [7, 5, 5] boxes 1
+n 4 interval 0 40 /100 degrees [13, 6, 6] boxes 1
+n 4 interval 40 52 /100 degrees [13, 6, 6] boxes 1
+n 4 interval 52 100 /100 degrees [8, 6, 6] boxes 1
+n 5 interval 0 40 /100 degrees [15, 7, 7] boxes 1
+n 5 interval 40 52 /100 degrees [15, 7, 7] boxes 1
+n 5 interval 52 100 /100 degrees [9, 7, 7] boxes 1
+n 6 interval 0 40 /100 degrees [17, 8, 8] boxes 1
+n 6 interval 40 52 /100 degrees [17, 8, 8] boxes 1
+n 6 interval 52 100 /100 degrees [10, 8, 8] boxes 1
+n 7 interval 0 40 /100 degrees [19, 9, 9] boxes 1
+n 7 interval 40 52 /100 degrees [19, 9, 9] boxes 1
+n 7 interval 52 100 /100 degrees [11, 9, 9] boxes 1
+n 8 interval 0 40 /100 degrees [21, 10, 10] boxes 1
+n 8 interval 40 52 /100 degrees [21, 10, 10] boxes 4
+n 8 interval 52 100 /100 degrees [12, 10, 10] boxes 4
+2 2.220446049250313e-16
+3 7.771561172376096e-16
+4 2.220446049250313e-16
+5 1.6653345369377348e-16
+6 2.914335439641036e-16
+7 3.3306690738754696e-16
+8 3.885780586188048e-16
+9 2.2898349882893854e-16
+n = 2 largest ratio to conjectured bound 0.9999000000
+n = 3 largest ratio to conjectured bound 0.9999333311
+n = 4 largest ratio to conjectured bound 0.9999499979
+n = 5 largest ratio to conjectured bound 0.9999599982
+n = 6 largest ratio to conjectured bound 0.9999666651
+n = 7 largest ratio to conjectured bound 0.9999714272
+n = 8 largest ratio to conjectured bound 0.9999749988
+Cases checked: 1008
