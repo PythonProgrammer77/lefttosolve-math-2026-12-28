@@ -1,0 +1,10 @@
+A lower 0.23023286
+C lower 0.1061691
+Lipschitz upper 6.74647973
+bad lower -0.39611849
+good lower 0.15540541
+All rational checks passed.
+Finite diagnostics at 240 angles
+harmonic plus defects 400 minimum observed D/d 0.574047
+centered defects 400 minimum observed D/d 0.53118
+Gaussian 400 minimum observed D/d 0.841725
