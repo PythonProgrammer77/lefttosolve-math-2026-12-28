@@ -1,0 +1,6 @@
+Exact pair intensity and convolution checks passed at 1000 rational parameters.
+n=1 k=1 observed=3.82671 SE=0.06184 expected=3.77259
+n=2 k=1 observed=6.38211 SE=0.10119 expected=6.54518
+n=3 k=1 observed=9.43198 SE=0.13957 expected=9.31777
+n=2 k=3 observed=8.70154 SE=0.09174 expected=8.54518
+Finite simulations are sanity checks only.
