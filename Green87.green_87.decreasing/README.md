@@ -1,0 +1,5 @@
+# A decreasing component of the probability of fixing a set
+
+A partial result on [Green 87, the decreasing variant](https://lefttosolve.com/p/Green87.green_87.decreasing). Mark each cycle of length j between k/2 and k independently with probability (j/k)(2j/k-1)/2. The probability of preserving a k-set containing a marked cycle decreases strictly with k, captures over 11% of the original probability at every positive k, and has a drop of order p(k)/k. We also bound the ratio of the full probabilities uniformly across logarithmic phases at large scales. The adjacent comparison without marks remains open.
+
+Read paper.md or compile paper.tex with pdflatex. Run `python3 verify.py` with assertions enabled, Python 3.10 or newer. The finite checks enumerate subset-sum sets with 55-digit decimal probabilities up to k=24. The constant estimate in Lemma 4 is checked in rational arithmetic for n through 10,000. Expected output is in test.log. The general proofs are in the paper and await independent review.
