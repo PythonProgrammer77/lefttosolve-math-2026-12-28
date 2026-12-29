@@ -1,0 +1,16 @@
+n 7 bound above n/2 7951291388941/200200000000000
+k 2 leaf counts [14]
+k 3 leaf counts [6, 10]
+k 4 leaf counts [4, 1]
+k 5 leaf counts [1, 1, 1]
+k 6 leaf counts [1, 1, 1]
+k 7 leaf counts [1, 1, 1, 1]
+n 8 bound above n/2 6904770527346397/3936933000000000000
+k 2 leaf counts [21]
+k 3 leaf counts [6, 20]
+k 4 leaf counts [10, 13]
+k 5 leaf counts [4, 8, 10]
+k 6 leaf counts [8, 1, 9]
+k 7 leaf counts [1, 1, 1, 1]
+k 8 leaf counts [1, 1, 1, 1]
+Exact certificates passed
