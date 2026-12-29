@@ -1,0 +1,3 @@
+Exact play with preclaimed ends: 161 boards, 307483 distinct game states
+Capped weight checks: 320922 including 58374 exact rational checks
+Joint partition and deletion checks: 561456
