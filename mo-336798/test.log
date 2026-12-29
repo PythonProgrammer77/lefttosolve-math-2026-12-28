@@ -1,0 +1,7 @@
+checked local systems including all right sides 3304
+zero-sum four-set counts [8, 6, 7, 7, 9, 9, 6, 7, 9, 7, 0, 10, 10, 9]
+translation rank 90 of 90
+augmented ranks [91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91, 91]
+graph6 SHA256 0d1dcf28396d26d632700ce913300d29da47cfe71deb09387e923206d373fc46
+vertices 960 degree 448, edges 215040 checked pairs 460320
+common neighbor counts within parts [32, 96, 128, 160, 192, 224, 256, 288, 320] across parts 208
