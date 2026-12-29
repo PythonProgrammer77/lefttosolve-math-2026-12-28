@@ -1,0 +1,9 @@
+opening values [-11, -9, -9, -10, -15, -15, -19]
+opening values [1685, 1408, 1428, 1408, 1408, 1428, 5695, 5704, 4876, 4562, 5741]
+signed and rational boards checked with and without Pareto pruning 1600
+worst-case family 1 states 4 bound 5
+worst-case family 2 states 21 bound 34
+worst-case family 3 states 121 bound 233
+worst-case family 4 states 730 bound 1597
+worst-case family 5 states 4521 bound 10946
+All finite checks passed.
