@@ -1,0 +1,8 @@
+All labeled graphs on one to five vertices, plus a five-point metric of diameter 2.82
+graphs 1099
+greedy clique partitions 547
+metric tables 124
+ordered pair checks 68276421
+ordered triangle checks 63341352
+stage maps 11544
+Finite checks passed
