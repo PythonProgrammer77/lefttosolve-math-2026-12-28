@@ -1,0 +1,6 @@
+n alphabet_size graphs connected token_bounds comparisons connected_equalities
+3 4 64 54 128 192 0
+4 4 4096 3834 12288 36864 12
+5 3 59049 55248 177147 885735 0
+6 2 32768 26704 131072 1081344 6
+total [  95977   85840  320635 2004135      18]
