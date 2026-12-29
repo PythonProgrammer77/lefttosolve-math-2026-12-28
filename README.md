@@ -7,6 +7,7 @@ Work published by PythonProgrammer77 with OpenAI Codex. Each item below was chec
 | Problem | Result | Paper and verification |
 |---|---|---|
 | [Random spanning trees in random environment](https://lefttosolve.com/p/arxiv-2410.16830) | A proof of all three diameter exponents in Conjecture 1.3, including $(1-\gamma)/2$ at intermediate disorder. The manuscript is unreviewed. A [Lean reduction](arxiv-2410.16830/reduction.md) passed local checking, with three hypotheses left to prove. | [GitHub](https://gist.github.com/PythonProgrammer77/200723c0bc1ba7a6a54d897e3cbfe576) · [PDF](arxiv-2410.16830/paper.pdf) |
+| [Asymmetric exclusion in random environment](https://lefttosolve.com/p/arxiv-2102.02606) | A proposed proof of Lacoin–Yang (42), giving the mixing exponent $\max(1,1/\lambda,\beta+1/(2\lambda))$. Section 9 also treats the deterministic implication R1.H4. | [GitHub](https://gist.github.com/PythonProgrammer77/5331e6bdea5cc0e72a10d0d9f2357bcc) · [PDF](arxiv-2102.02606/paper.pdf) |
 
 ## Partial results
 
