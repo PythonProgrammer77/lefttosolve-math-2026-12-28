@@ -1,0 +1,5 @@
+n=16 p=1/16 t=2 success ratio OneMax/BinVal 1.002918048220
+n=32 p=1/32 t=3 success ratio OneMax/BinVal 1.004741013283
+n=48 p=1/48 t=4 success ratio OneMax/BinVal 1.006482399457
+n=64 p=1/64 t=5 success ratio OneMax/BinVal 1.008206162284
+n=80 p=1/80 t=6 success ratio OneMax/BinVal 1.009924709094

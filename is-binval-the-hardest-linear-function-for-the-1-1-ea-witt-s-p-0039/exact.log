@@ -1,0 +1,10 @@
+n=1, p=1/64, through t=5, tested 6 vectors, 0 strict
+n=2, p=1/64, through t=5, tested 21 vectors, 0 strict
+n=3, p=1/64, through t=5, tested 56 vectors, 43 strict
+n=4, p=1/64, through t=5, tested 126 vectors, 125 strict
+n=5, p=1/64, through t=5, tested 252 vectors, 252 strict
+n=6, p=1/64, through t=5, tested 462 vectors, 462 strict
+n=7, p=1/160, through t=11, tested 5 vectors, 3 strict
+checked all BinVal time and coordinate ratios at n=8, p=1/256 through r=16
+checked all BinVal time and coordinate ratios at n=9, p=1/128 through r=8
+All checks passed.
